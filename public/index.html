@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <title>CS2 GOLD | اسکین‌های کانتر</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="/">CS2 <span>GOLD</span></a>
+    <nav>
+      <a href="#features">قوانین</a>
+      <a href="#skins">اسکین‌ها</a>
+      <a href="#support">پشتیبانی</a>
+    </nav>
+    <button class="gold-btn" id="loginOpen">ورود / ثبت‌نام</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="overlay"></div>
+      <div class="hero-content">
+        <span class="eyebrow">COUNTER STRIKE 2 REWARDS</span>
+        <h1>دنیای اسکین‌های <span>CS2</span></h1>
+        <p>
+          دوستان خود را دعوت کنید، شرایط طرح را تکمیل کنید
+          و فرصت شرکت در دریافت اسکین‌های ویژه را به دست آورید.
+        </p>
+        <button class="gold-btn large" id="startBtn">
+          شروع و ثبت‌نام
+        </button>
+        <div class="hero-note">سه دعوت معتبر برای تکمیل شرایط لازم است</div>
+      </div>
+    </section>
+
+    <section class="skins" id="skins">
+      <div class="section-title">
+        <span>COLLECTION</span>
+        <h2>دنیای اسکین‌های محبوب</h2>
+      </div>
+      <div class="skin-grid">
+        <article class="skin-card">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800"
+               alt="Gaming collection">
+          <h3>Elite Collection</h3>
+          <p>مجموعه اسکین‌های ویژه</p>
+        </article>
+        <article class="skin-card">
+          <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=800"
+               alt="Gaming setup">
+          <h3>Premium Collection</h3>
+          <p>مجموعه حرفه‌ای</p>
+        </article>
+        <article class="skin-card">
+          <img src="https://images.unsplash.com/photo-1547394765-185e1e68f34e?w=800"
+               alt="Gaming scene">
+          <h3>Gold Collection</h3>
+          <p>مجموعه طلایی</p>
+        </article>
+      </div>
+      <p class="disclaimer">
+        تصاویر این بخش نمایشی هستند و به معنی موجود بودن یا تضمین
+        دریافت آیتم‌های نمایش داده‌شده نیستند.
+      </p>
+    </section>
+
+    <section class="features" id="features">
+      <div class="section-title">
+        <span>HOW IT WORKS</span>
+        <h2>چطور در طرح شرکت کنیم؟</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><b>01</b><h3>ثبت‌نام</h3><p>حساب کاربری خود را بسازید.</p></div>
+        <div class="step"><b>02</b><h3>دعوت دوستان</h3><p>لینک اختصاصی خود را ارسال کنید.</p></div>
+        <div class="step"><b>03</b><h3>تأیید دعوت‌ها</h3><p>سه دوست ثبت‌نام کنند و عضویتشان تأیید شود.</p></div>
+        <div class="step"><b>04</b><h3>بررسی نهایی</h3><p>وضعیت درخواست خود را در پنل ببینید.</p></div>
+      </div>
+    </section>
+
+    <section class="auth-section" id="auth">
+      <div class="auth-card">
+        <h2 id="authTitle">ساخت حساب کاربری</h2>
+        <p>برای شرکت در طرح، حساب خود را بسازید.</p>
+        <form id="authForm">
+          <input name="username" placeholder="نام کاربری" required minlength="3">
+          <input name="password" type="password"
+                 placeholder="رمز عبور (حداقل ۸ کاراکتر)" required minlength="8">
+          <input name="referral" id="referral" placeholder="کد دعوت (اختیاری)">
+          <button class="gold-btn large" type="submit">ثبت‌نام</button>
+        </form>
+        <p id="authMessage" class="message"></p>
+        <button class="text-btn" id="switchAuth">قبلاً ثبت‌نام کرده‌ام؟ ورود</button>
+      </div>
+    </section>
+
+    <section class="dashboard" id="dashboard" hidden>
+      <div class="section-title">
+        <span>USER PANEL</span>
+        <h2>پنل کاربری</h2>
+      </div>
+      <div class="dash-card">
+        <h3 id="welcome"></h3>
+        <p>کد دعوت اختصاصی شما:</p>
+        <div class="invite-box">
+          <code id="inviteCode"></code>
+          <button class="gold-btn" id="copyInvite">کپی لینک</button>
+        </div>
+        <div class="progress">
+          <div><span>دعوت‌های تأییدشده</span><b id="progressText">۰ از ۳</b></div>
+          <div class="progress-track"><div id="progressBar"></div></div>
+        </div>
+        <p id="statusText"></p>
+        <button class="gold-btn" id="logoutBtn">خروج از حساب</button>
+      </div>
+    </section>
+
+    <section class="support" id="support">
+      <h2>نیاز به راهنمایی دارید؟</h2>
+      <p>برای پشتیبانی با مدیر پروژه در بله در ارتباط باشید.</p>
+      <a class="gold-btn" href="https://ble.ir/gad_ged" target="_blank"
+         rel="noopener noreferrer">@gad_ged در بله</a>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo" href="/">CS2 <span>GOLD</span></a>
+    <p>© 2026 CS2 GOLD — پروژه مستقل و غیررسمی</p>
+    <p>وابسته به Valve یا سازندگان Counter-Strike 2 نیست.</p>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
