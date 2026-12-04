@@ -1,0 +1,20 @@
+
+{
+  "name": "cs2-gold-rewards",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CS2 Gold Rewards website with Bale bot",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node --watch server/server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "better-sqlite3": "^12.2.0",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.0.1",
+    "helmet": "^8.1.0"
+  }
+}
